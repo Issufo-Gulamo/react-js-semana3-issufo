@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* dark mode helper */
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+}
+.dark {
+  --bg: #0b1220;
+  --text: #e6eef8;
+}
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
